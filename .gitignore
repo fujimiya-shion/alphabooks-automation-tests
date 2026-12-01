@@ -1,0 +1,6 @@
+node_modules/
+test-results/
+test-report/
+playwright-report/
+.~lock.*
+materials/_ban_goc/

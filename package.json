@@ -1,0 +1,13 @@
+{
+  "name": "alphabooks-automation-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automated UI tests for shop.alphabooks.vn using Playwright",
+  "scripts": {
+    "start": "npm install --no-audit --no-fund && npx playwright install chromium firefox && npx playwright test",
+    "report": "npx playwright show-report test-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
+  }
+}
